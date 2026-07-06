@@ -1,0 +1,7 @@
+order of reaction,1
+Rate constant of a reaction,0.5,s^-1
+Half life of reaction (s),1.3862943611198906
+Time (s),Concentration (mol L^-1),Conversion
+0,30.0,0.0
+5,2.462549958716964,0.9179150013761012
+10,0.20213840997256402,0.9932620530009145
